@@ -1,0 +1,192 @@
+/* -------------------------------------------------
+   Fresh, modern, card-based UI with soft gradients
+   and glassmorphism effect
+------------------------------------------------- */
+
+:root {
+  --primary: #4f46e5;
+  --primary-light: #6366f1;
+  --secondary: #0ea5e9;
+  --danger: #dc2626;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+  --bg: #eef3ff;
+  --white: #ffffff;
+
+  --radius: 14px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+
+  --glass: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.4);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #eef3ff, #dce4ff);
+  color: var(--text-dark);
+}
+
+/* -------------------------------------------------
+   HEADER
+------------------------------------------------- */
+
+.header {
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(12px);
+  background: var(--glass);
+  border-bottom: 1px solid var(--glass-border);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--primary);
+}
+
+nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--primary);
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--primary-light);
+}
+
+/* -------------------------------------------------
+   BUTTONS
+------------------------------------------------- */
+
+.add-btn {
+  padding: 0.6rem 1.2rem;
+  background: var(--primary);
+  color: white !important;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  box-shadow: var(--shadow);
+}
+
+.add-btn:hover {
+  background: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+/* Danger / delete */
+.btn-danger {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #b91c1c;
+}
+
+/* -------------------------------------------------
+   SEARCH BAR
+------------------------------------------------- */
+
+.search-box {
+  width: 100%;
+  max-width: 380px;
+  margin: 1.5rem auto;
+  padding: 0.9rem 1rem;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(8px);
+  font-size: 1rem;
+  box-shadow: var(--shadow);
+}
+
+/* -------------------------------------------------
+   CONTACT CARD
+------------------------------------------------- */
+
+.card {
+  background: var(--white);
+  padding: 1.4rem;
+  margin: 1rem 0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.12);
+}
+
+.card .info {
+  display: flex;
+  flex-direction: column;
+}
+
+.card .name {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.card .email {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* -------------------------------------------------
+   FORMS
+------------------------------------------------- */
+
+form {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow);
+  max-width: 450px;
+  margin: 20px auto;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.6rem 0;
+  border-radius: var(--radius);
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* -------------------------------------------------
+   GRID LAYOUT
+------------------------------------------------- */
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding-top: 1.5rem;
+}
